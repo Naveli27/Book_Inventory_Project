@@ -1,4 +1,3 @@
-# Book_Inventory_Project
 # 📚 Bibliotheca - Book Inventory Management System
 
 A sophisticated React-based web application for managing book inventories with full CRUD operations, responsive design, and elegant UI.
@@ -326,4 +325,4 @@ For questions or support, please:
 
 **Built with ❤️ using React**
 
-
+*Last Updated: January 2026*
